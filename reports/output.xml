@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.0 on win32)" generated="2026-06-04T21:07:01.779607" rpa="false" schemaversion="5">
+<suite id="s1" name="Suscripcion" source="C:\ProyectosPython\robot_project\tests\suscripcion.robot">
+<test id="s1-t1" name="Suscripcion Exitosa" line="6">
+<kw name="Abrir Sitio" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:02.186979" level="INFO">Opening browser 'edge' to base url 'https://automationexercise.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-04T21:07:02.186979" elapsed="5.476001"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-04T21:07:07.663975" elapsed="0.058130"/>
+</kw>
+<status status="PASS" start="2026-06-04T21:07:02.186979" elapsed="5.535126"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:07.723110" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-06-04T21:07:07.723110" elapsed="0.018015"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:07.743129" level="INFO">Typing text 'prueba@gmail.com' into text field 'id=susbscribe_email'.</msg>
+<arg>id=susbscribe_email</arg>
+<arg>prueba@gmail.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-04T21:07:07.741125" elapsed="0.246388"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:07.987513" level="INFO">Clicking element 'id=subscribe'.</msg>
+<arg>id=subscribe</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-04T21:07:07.987513" elapsed="0.114993"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>You have been successfully subscribed!</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-04T21:07:08.102506" elapsed="0.023926"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:08.177715" level="INFO">Current page contains text 'You have been successfully subscribed!'.</msg>
+<arg>You have been successfully subscribed!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-04T21:07:08.127436" elapsed="0.050279"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:08.211530" level="INFO">Element 'xpath=//*[contains(text(),'successfully subscribed')]' is displayed.</msg>
+<arg>xpath=//*[contains(text(),'successfully subscribed')]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-04T21:07:08.178712" elapsed="0.032818"/>
+</kw>
+<kw name="Tomar Evidencia" owner="keywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-04T21:07:08.419171" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../screenshots/suscripcion.png"&gt;&lt;img src="../screenshots/suscripcion.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>../screenshots/${nombre}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-04T21:07:08.212533" elapsed="0.206638"/>
+</kw>
+<arg>suscripcion</arg>
+<status status="PASS" start="2026-06-04T21:07:08.212533" elapsed="0.206638"/>
+</kw>
+<kw name="Cerrar Sitio" owner="keywords">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-04T21:07:08.419171" elapsed="2.314392"/>
+</kw>
+<status status="PASS" start="2026-06-04T21:07:08.419171" elapsed="2.314392"/>
+</kw>
+<status status="PASS" start="2026-06-04T21:07:02.184930" elapsed="8.548633"/>
+</test>
+<status status="PASS" start="2026-06-04T21:07:01.779607" elapsed="8.955203"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suscripcion" id="s1" pass="1" fail="0" skip="0">Suscripcion</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
